@@ -1,59 +1,7 @@
 from heroes import*
 from imprimir import *
 from validaciones import*
-def agregar_heroe(lista:list):
-    identidad = input("Ingrese identidad: ")
-    while identidad == "":
-        identidad = input("Error. Ingrese identidad: ")
 
-    empresa = input("Ingrese empresa (DC Comics / Marvel Comics): ")
-    while empresa != "DC Comics" and empresa != "Marvel Comics":
-        empresa = input("Error. Ingrese empresa válida: ")
-
-    
-    altura = float(input("Ingrese altura: "))
-    while altura <= 0:
-        altura = float(input("Error. Ingrese altura mayor a 0: "))
-
-    
-    peso = float(input("Ingrese peso: "))
-    while peso <= 0:
-        peso = float(input("Error. Ingrese peso mayor a 0: "))
-
-    genero = input("Ingrese género (M/F/NB): ")
-    while genero != "M" and genero != "F" and genero != "NB":
-        genero = input("Error. Ingrese género válido: ")
-
-
-    color_ojos = input("Ingrese color de ojos: ")
-
-    color_pelo = input("Ingrese color de pelo: ")
-
-    fuerza = int(input("Ingrese fuerza: "))
-    while fuerza <= 0:
-        fuerza = int(input("Error. Ingrese fuerza mayor a 0: "))
-
-    
-    inteligencia = input("Ingrese inteligencia: ")
-
-    while inteligencia != "low" and inteligencia != "average" and inteligencia != "good" and inteligencia != "high" and inteligencia != "genius":
-        inteligencia = input("Error. Ingrese inteligencia válida: ")
-
-    
-    heroe = [
-        identidad,
-        empresa,
-        altura,
-        peso,
-        genero,
-        color_ojos,
-        color_pelo,
-        fuerza,
-        inteligencia
-    ]
-
-
-    lista.append(heroe)
 def agregar_heroe(lista:list):
 
     nombre = input("Ingrese nombre: ")
